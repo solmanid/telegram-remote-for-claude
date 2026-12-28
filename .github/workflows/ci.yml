@@ -1,0 +1,30 @@
+name: CI
+on:
+  push:
+    branches: [master, main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+        python: ["3.12", "3.13"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          python-version: ${{ matrix.python }}
+      - run: uv sync --frozen --extra voice
+      - run: uv run --frozen pytest -q
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      - run: shellcheck install.sh
+      - run: uv sync --frozen --extra voice
+      - run: uvx pyright --pythonpath .venv/bin/python *.py

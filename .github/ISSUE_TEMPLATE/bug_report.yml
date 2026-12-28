@@ -1,0 +1,25 @@
+name: Bug report
+description: Something does not work
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Remove tokens, IDs, file paths and code you don't want to share. Report security problems privately, as described in SECURITY.md.
+  - type: textarea
+    id: what
+    attributes: {label: "What happened, and what did you expect?"}
+    validations: {required: true}
+  - type: textarea
+    id: steps
+    attributes: {label: Steps to reproduce}
+    validations: {required: true}
+  - type: input
+    id: system
+    attributes: {label: Operating system, placeholder: "macOS 15, Ubuntu 24.04..."}
+    validations: {required: true}
+  - type: input
+    id: claude
+    attributes: {label: "Output of claude --version"}
+  - type: textarea
+    id: logs
+    attributes: {label: Logs, render: text}

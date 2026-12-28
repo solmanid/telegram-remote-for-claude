@@ -1,0 +1,31 @@
+[project]
+name = "tg-claude"
+version = "0.1.0"
+description = "Control Claude Code on your own computers from Telegram"
+readme = "README.md"
+license = "MIT"
+keywords = ["telegram-bot", "claude", "claude-code", "ai-agents", "remote-control"]
+requires-python = ">=3.12"
+dependencies = [
+    "aiogram>=3.20",
+    "aiohttp-socks>=0.10",
+    "claude-agent-sdk>=0.2.205",
+    "python-dotenv>=1.0",
+]
+
+[project.urls]
+Repository = "https://github.com/solmanid/tg-claude"
+Issues = "https://github.com/solmanid/tg-claude/issues"
+
+[project.optional-dependencies]
+# av 19 dropped an argument that faster-whisper 1.2.1 still passes
+voice = ["faster-whisper>=1.2.1", "av<16", "piper-tts>=1.9.2"]
+
+[dependency-groups]
+dev = ["pytest>=8", "pytest-asyncio>=0.24"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+pythonpath = ["."]
+testpaths = ["tests"]
