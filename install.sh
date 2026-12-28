@@ -9,7 +9,7 @@ die() { echo "❌ $*" >&2; exit 1; }
 [ "$(id -u)" -ne 0 ] || die "Run this as your normal user, not root or sudo. Claude should not have root access."
 if [ "$OS" = Darwin ]; then
   case "$DIR/" in "$HOME/Desktop/"*|"$HOME/Documents/"*|"$HOME/Downloads/"*)
-    die "Move the project to your home folder, such as ~/tg-claude. macOS limits what services can read here.";; esac
+    die "Move the project to your home folder, such as ~/telegram-remote-for-claude. macOS limits what services can read here.";; esac
 fi
 export PATH="$HOME/.local/bin:$PATH"
 command -v uv >/dev/null || die "uv is not installed: https://docs.astral.sh/uv/getting-started/installation/"

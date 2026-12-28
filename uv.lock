@@ -1729,7 +1729,7 @@ wheels = [
 ]
 
 [[package]]
-name = "tg-claude"
+name = "telegram-remote-for-claude"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [

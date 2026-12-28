@@ -1,8 +1,8 @@
 **English** · [فارسی](docs/README.fa.md)
 
-# tg-claude
+# Telegram Remote for Claude
 
-[![CI](https://github.com/solmanid/tg-claude/actions/workflows/ci.yml/badge.svg)](https://github.com/solmanid/tg-claude/actions/workflows/ci.yml)
+[![CI](https://github.com/solmanid/telegram-remote-for-claude/actions/workflows/ci.yml/badge.svg)](https://github.com/solmanid/telegram-remote-for-claude/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue.svg)
 ![macOS | Linux](https://img.shields.io/badge/platform-macOS%20%7C%20Linux-lightgrey.svg)
@@ -29,8 +29,8 @@ You need macOS or Linux, [Claude Code](https://code.claude.com/docs) signed in, 
 2. Run this as your normal user, not root:
 
    ```bash
-   git clone https://github.com/solmanid/tg-claude.git ~/tg-claude
-   cd ~/tg-claude
+   git clone https://github.com/solmanid/telegram-remote-for-claude.git ~/telegram-remote-for-claude
+   cd ~/telegram-remote-for-claude
    ./install.sh
    ```
 
@@ -45,7 +45,7 @@ The installer adds a launchd service on macOS or a systemd user service on Linux
 ```mermaid
 flowchart LR
     P[Your phone] <--> T[Telegram]
-    B[tg-claude on your computer] -- asks for new messages --> T
+    B[The bot on your computer] -- asks for new messages --> T
     B --> C[Claude Code] --> F[Your files and shell]
     C <--> A[Anthropic API]
 ```
@@ -107,7 +107,7 @@ launchctl kickstart -k gui/$(id -u)/com.claude-tg.bot     # macOS
 
 ## Alternatives
 
-Anthropic offers [Remote Control](https://code.claude.com/docs/en/remote-control), which uses the Claude app, and a [Telegram channel plugin](https://code.claude.com/docs/en/channels) for one open session. Try those first if they cover your needs. tg-claude adds several machines and projects in one chat, voice, and Persian support.
+Anthropic offers [Remote Control](https://code.claude.com/docs/en/remote-control), which uses the Claude app, and a [Telegram channel plugin](https://code.claude.com/docs/en/channels) for one open session. Try those first if they cover your needs. This project adds several machines and projects in one chat, voice, and Persian support.
 
 ## Usage and accounts
 

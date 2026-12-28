@@ -1,6 +1,6 @@
 # Security
 
-tg-claude can run commands on your computer, so security reports matter.
+Telegram Remote for Claude can run commands on your computer, so security reports matter.
 
 **Please don't open a public issue for a vulnerability.** Use **Security → Report a vulnerability** on this repository. Include the steps to reproduce it and what an attacker could do. Never include your bot token.
 

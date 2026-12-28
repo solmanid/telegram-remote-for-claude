@@ -1,5 +1,5 @@
 [project]
-name = "tg-claude"
+name = "telegram-remote-for-claude"
 version = "0.1.0"
 description = "Control Claude Code on your own computers from Telegram"
 readme = "README.md"
@@ -14,8 +14,8 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/solmanid/tg-claude"
-Issues = "https://github.com/solmanid/tg-claude/issues"
+Repository = "https://github.com/solmanid/telegram-remote-for-claude"
+Issues = "https://github.com/solmanid/telegram-remote-for-claude/issues"
 
 [project.optional-dependencies]
 # av 19 dropped an argument that faster-whisper 1.2.1 still passes

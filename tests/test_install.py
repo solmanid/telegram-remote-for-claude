@@ -11,7 +11,7 @@ SCRIPT = Path(__file__).parent.parent / "install.sh"
 
 def install(tmp_path, system, uid="1000", systemd=True):
     tools, home = tmp_path / "bin", tmp_path / "my home"
-    project = home / "tg-claude"
+    project = home / "telegram-remote-for-claude"
     (project / ".venv/bin").mkdir(parents=True)
     tools.mkdir()
     scripts = {name: "exit 0" for name in ("uv", "claude", "plutil", "launchctl", "loginctl", "sleep")}

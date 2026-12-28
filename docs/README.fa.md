@@ -1,6 +1,6 @@
 [English](../README.md) · **فارسی**
 
-# tg-claude
+# Telegram Remote for Claude
 
 **کنترل Claude Code روی کامپیوترهای خودت، از داخل تلگرام.** پروژهٔ مستقل و غیررسمی؛ وابسته به Anthropic یا Telegram نیست.
 
@@ -16,8 +16,8 @@
 2. با کاربر عادی، نه root، در پوشهٔ home (روی مک نه در Desktop، Documents یا Downloads):
 
    ```bash
-   git clone https://github.com/solmanid/tg-claude.git ~/tg-claude
-   cd ~/tg-claude
+   git clone https://github.com/solmanid/telegram-remote-for-claude.git ~/telegram-remote-for-claude
+   cd ~/telegram-remote-for-claude
    ./install.sh
    ```
 
@@ -52,7 +52,7 @@
 در ترمینال همان سیستم:
 
 ```bash
-cd ~/tg-claude
+cd ~/telegram-remote-for-claude
 .venv/bin/python accounts.py add work    # صفحهٔ ورود باز می‌شود
 .venv/bin/python accounts.py list
 ```
